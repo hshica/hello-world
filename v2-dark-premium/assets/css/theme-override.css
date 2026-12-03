@@ -1,0 +1,103 @@
+/* V2 — Dark Premium Override */
+:root {
+  --navy:        #0a0f1e;
+  --navy-light:  #111827;
+  --blue:        #c9a84c;
+  --blue-hover:  #b8963e;
+  --blue-light:  #e2c06d;
+  --sky:         #111827;
+  --text:        #e2e8f0;
+  --text-muted:  #94a3b8;
+  --white:       #0a0f1e;
+  --border:      #1e293b;
+}
+
+body {
+  background: #0a0f1e;
+  color: #e2e8f0;
+}
+
+/* Nav */
+.site-header, .navbar {
+  background: rgba(10, 15, 30, 0.97) !important;
+  border-bottom: 1px solid #1e293b;
+}
+.nav-link, .navbar a { color: #e2e8f0 !important; }
+.nav-cta, .btn-cta {
+  background: #c9a84c !important;
+  color: #0a0f1e !important;
+  border-color: #c9a84c !important;
+}
+.nav-cta:hover, .btn-cta:hover {
+  background: #b8963e !important;
+}
+
+/* Hero */
+.hero, #hero {
+  background: linear-gradient(135deg, #0a0f1e 0%, #0f1f3d 50%, #0a0f1e 100%) !important;
+}
+.hero h1, .hero-title { color: #f8fafc !important; }
+.hero p, .hero-subtitle { color: #94a3b8 !important; }
+
+/* Buttons */
+.btn-primary, .btn-cta-hero {
+  background: #c9a84c !important;
+  color: #0a0f1e !important;
+  border: none !important;
+}
+.btn-primary:hover { background: #b8963e !important; }
+.btn-secondary, .btn-outline {
+  border-color: #c9a84c !important;
+  color: #c9a84c !important;
+  background: transparent !important;
+}
+
+/* Sections */
+section, .section {
+  background: #0a0f1e !important;
+}
+.section-alt, .bg-light, .bg-sky {
+  background: #111827 !important;
+}
+
+/* Cards */
+.card, .service-card, .pillar-card, .pricing-card {
+  background: #111827 !important;
+  border: 1px solid #1e293b !important;
+  color: #e2e8f0 !important;
+}
+.card:hover, .service-card:hover {
+  border-color: #c9a84c !important;
+  box-shadow: 0 8px 32px rgba(201, 168, 76, 0.15) !important;
+}
+
+/* Headings */
+h1, h2, h3, h4 { color: #f8fafc !important; }
+.section-label, .eyebrow { color: #c9a84c !important; }
+
+/* Stats */
+.stat-number, .stat-value { color: #c9a84c !important; }
+
+/* Pricing */
+.pricing-card.featured, .pricing-card.popular {
+  border-color: #c9a84c !important;
+  background: #111827 !important;
+}
+.pricing-badge, .badge-popular {
+  background: #c9a84c !important;
+  color: #0a0f1e !important;
+}
+
+/* Footer */
+footer, .site-footer {
+  background: #050810 !important;
+  border-top: 1px solid #1e293b !important;
+  color: #64748b !important;
+}
+
+/* Ticker / status bar */
+.ticker, .status-bar, .marquee-wrapper {
+  background: #111827 !important;
+  border-color: #1e293b !important;
+  color: #94a3b8 !important;
+}

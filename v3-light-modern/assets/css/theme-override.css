@@ -1,0 +1,114 @@
+/* V3 — Light Modern Override */
+:root {
+  --navy:        #1e40af;
+  --navy-light:  #2563eb;
+  --blue:        #2563eb;
+  --blue-hover:  #1d4ed8;
+  --blue-light:  #3b82f6;
+  --sky:         #f8fafc;
+  --text:        #0f172a;
+  --text-muted:  #475569;
+  --accent:      #0ea5e9;
+}
+
+body {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* Nav */
+.site-header, .navbar {
+  background: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.08) !important;
+  border-bottom: none !important;
+}
+.nav-cta, .btn-cta {
+  background: #2563eb !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+}
+.nav-cta:hover { background: #1d4ed8 !important; }
+
+/* Hero */
+.hero, #hero {
+  background: linear-gradient(160deg, #eff6ff 0%, #dbeafe 40%, #bfdbfe 100%) !important;
+}
+.hero h1, .hero-title { color: #0f172a !important; }
+.hero p, .hero-subtitle { color: #475569 !important; }
+
+/* Buttons */
+.btn-primary, .btn-cta-hero {
+  background: #2563eb !important;
+  color: #fff !important;
+  border-radius: 8px !important;
+  box-shadow: 0 4px 14px rgba(37,99,235,0.3) !important;
+}
+.btn-primary:hover { background: #1d4ed8 !important; }
+.btn-secondary, .btn-outline {
+  border-color: #2563eb !important;
+  color: #2563eb !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+}
+
+/* Sections */
+section, .section { background: #ffffff !important; }
+.section-alt, .bg-light, .bg-sky { background: #f8fafc !important; }
+
+/* Cards */
+.card, .service-card, .pillar-card, .pricing-card {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-radius: 16px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06) !important;
+  color: #0f172a !important;
+}
+.card:hover, .service-card:hover {
+  box-shadow: 0 8px 32px rgba(37,99,235,0.12) !important;
+  border-color: #93c5fd !important;
+  transform: translateY(-2px);
+}
+
+/* Headings */
+h1, h2, h3 { color: #0f172a !important; }
+.section-label, .eyebrow {
+  color: #2563eb !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+}
+
+/* Stats */
+.stat-number, .stat-value { color: #2563eb !important; }
+
+/* Pricing */
+.pricing-card.featured, .pricing-card.popular {
+  border-color: #2563eb !important;
+  box-shadow: 0 8px 32px rgba(37,99,235,0.15) !important;
+}
+.pricing-badge, .badge-popular {
+  background: #2563eb !important;
+  color: #fff !important;
+  border-radius: 20px !important;
+}
+
+/* Testimonials — add a subtle pull-quote style */
+blockquote {
+  border-left: 4px solid #2563eb !important;
+  background: #eff6ff !important;
+  border-radius: 0 12px 12px 0 !important;
+  padding: 1.5rem 2rem !important;
+  color: #1e40af !important;
+}
+
+/* Footer */
+footer, .site-footer {
+  background: #0f172a !important;
+  color: #94a3b8 !important;
+}
+
+/* Ticker / status bar */
+.ticker, .status-bar, .marquee-wrapper {
+  background: #eff6ff !important;
+  border-color: #bfdbfe !important;
+  color: #1e40af !important;
+}
